@@ -1,0 +1,21 @@
+body {
+   background-color: orange;
+  font-family: arial;
+
+}
+
+.my-work {
+   background-color: grey;
+  color: orange;
+  font-weight: bold;
+  border: 3px solid green;
+  text-align: center;
+
+}
+
+.work-card {
+  color: orange;
+  background-color: grey;
+  border: 2px solid green;
+
+}
